@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>GENGAR TOPUP,ID</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+body{background:#07070b;color:#fff;display:flex;justify-content:center;min-height:100vh}
+.app{width:100%;max-width:450px;background:#0b0b11;min-height:100vh;padding-bottom:84px;position:relative;overflow-x:hidden}
+.hide{display:none!important}
+.top{background:#101018;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1d1d2b;position:sticky;top:0;z-index:30}
+.brand{display:flex;align-items:center;gap:9px;cursor:pointer}
+.blogo{width:40px;height:40px;border-radius:10px;overflow:hidden;background:#000;border:1px solid #9333ea;flex-shrink:0}
+.blogo img{width:100%;height:100%;display:block;object-fit:cover}
+.btxt h1{font-size:14px;font-weight:800}
+.btxt h1 span{color:#c084fc}
+.btxt p{font-size:8px;color:#a855f7;letter-spacing:1px;font-weight:700}
+.pill{background:#191925;border:1px solid #2b2b3d;color:#e4e4e7;padding:6px 10px;border-radius:99px;font-size:11px;font-weight:700;cursor:pointer}
+.country-select{width:118px;max-width:118px;min-width:0;background:#191925;border:1px solid #2b2b3d;color:#e4e4e7;padding:8px 7px;border-radius:11px;font-size:10px;font-weight:700;outline:none}
+.hero{padding:14px;background:linear-gradient(180deg,#170d29,#0b0b11)}
+.banner{width:100%;aspect-ratio:800/440;border-radius:14px;overflow:hidden;border:1px solid #7e22ce;background:#000;margin-bottom:10px;position:relative;touch-action:pan-y}
+.banner-track{display:flex;width:100%;height:100%;transition:transform .35s ease;will-change:transform}
+.banner-slide{min-width:100%;width:100%;height:100%;flex-shrink:0;overflow:hidden;background:#000}
+.banner-slide img{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+.bdots{position:absolute;bottom:6px;left:0;right:0;display:flex;justify-content:center;gap:5px;z-index:5}
+.bdots span{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35);cursor:pointer}
+.bdots span.on{background:#c084fc;width:16px;border-radius:99px}
+.hero h2{font-size:15px;font-weight:800}
+.hero h2 span{color:#c084fc}
+.hero p{font-size:11px;color:#a1a1aa;margin-top:2px}
+.sbox{margin-top:10px;background:#161622;border:1px solid #2a2a3c;border-radius:10px;padding:0 10px}
+.sbox input{width:100%;background:none;border:none;outline:none;color:#fff;padding:10px 0;font-size:13px}
+.sec{padding:0 14px;margin-top:14px}
+.sec-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.sec-h h3{font-size:15px;font-weight:800}
+.sec-h span{font-size:11px;color:#a1a1aa}
+.cats{display:flex;gap:6px;overflow-x:auto}
+.cats button{background:#151521;border:1px solid #27273a;color:#d4d4d8;padding:6px 10px;border-radius:8px;font-size:11px;font-weight:700;white-space:nowrap;cursor:pointer}
+.cats button.on{background:#9333ea;border-color:#9333ea;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+#grid1{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+#grid1 .tile{text-align:left;border-radius:16px;padding-bottom:10px}
+#grid1 .tile-art{height:auto;aspect-ratio:1/1;background:#0e0e17;overflow:hidden}
+#grid1 .tile-art img{width:100%;height:100%;object-fit:cover;border-radius:0}
+#grid1 .tile h4{font-size:13px;margin:9px 10px 3px;padding:0;white-space:normal}
+#grid1 .tile small{display:block;font-size:12px;margin:0 10px}
+.tile{background:#13131e;border:1px solid #202032;border-radius:12px;overflow:hidden;cursor:pointer;text-align:center;padding-bottom:8px}
+.tile-art{height:76px;display:flex;align-items:center;justify-content:center;background:#0e0e17;position:relative}
+.tile-art img{width:56px;height:56px;object-fit:cover;border-radius:10px}
+.hot{position:absolute;top:4px;left:4px;background:#ef4444;color:#fff;font-size:7px;font-weight:800;padding:1px 4px;border-radius:3px}
+.tile h4{font-size:10px;font-weight:700;margin-top:5px;padding:0 3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile small{font-size:9px;color:#c084fc;font-weight:700}
+.finfo{margin:14px;padding:10px;border-radius:10px;background:#101019;border:1px solid #1e1e30;font-size:10px;color:#9ca3af;line-height:1.5;text-align:center}
+.phead{background:#11111a;padding:10px 14px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #1f1f30}
+.back{width:30px;height:30px;border-radius:50%;background:#1d1d2c;border:1px solid #2e2e44;color:#fff;font-size:15px;cursor:pointer}
+.phinfo h3{font-size:14px;font-weight:800}
+.phinfo p{font-size:10px;color:#34d399}
+.gdetail{margin:12px 14px;border-radius:12px;border:1px solid #2d2d44;background:#12121d;padding:10px;display:flex;align-items:center;gap:10px}
+.gdetail img{width:54px;height:54px;object-fit:cover;border-radius:10px}
+.gtxt h2{font-size:15px;font-weight:800}
+.gtxt p{font-size:10px;color:#a1a1aa}
+.box{margin:10px 14px 0;background:#12121c;border:1px solid #212134;border-radius:12px;padding:12px}
+.st{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;margin-bottom:8px}
+.sn{width:18px;height:18px;border-radius:50%;background:#9333ea;font-size:10px;display:flex;align-items:center;justify-content:center;font-weight:800}
+.irow{display:flex;gap:8px}
+.inp{width:100%;background:#181826;border:1px solid #2d2d42;border-radius:8px;padding:9px;color:#fff;font-size:12px;outline:none}
+.mini{font-size:10px;color:#c084fc;font-weight:700;background:none;border:none;margin-top:6px;cursor:pointer}
+.ngrid,.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.nom,.pay{background:#181826;border:1px solid #2c2c40;border-radius:14px;padding:17px 14px;min-height:82px;color:#fff;text-align:left;font-size:14px;cursor:pointer}
+.nom.on,.pay.on{border-color:#a855f7;background:rgba(147,51,234,.15)}
+.nom b,.pay b{display:block;font-size:16px;line-height:1.4}
+.nom span{display:block;font-size:13px;color:#c084fc;font-weight:700;margin-top:6px}
+.cod-name{margin-top:10px}.cod-name label{display:block;font-size:11px;color:#ddd;margin-bottom:6px}.cod-name input{width:100%;background:#181826;border:1px solid #555;border-radius:9px;padding:11px;color:#fff;font-size:13px}.err{background:rgba(239,68,68,.15);border:1px solid #ef4444;color:#fca5a5;font-size:11px;padding:7px;border-radius:8px;margin-top:6px}
+.cbar{position:relative;width:auto;max-width:none;margin:12px 14px 18px;background:#12121c;border:1px solid #26263a;border-radius:14px;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cbar b{font-size:14px;color:#c084fc}
+.buy{background:#9333ea;color:#fff;border:none;padding:10px 18px;border-radius:9px;font-weight:800;font-size:12px;cursor:pointer}
+.buy:disabled{opacity:.5;cursor:not-allowed}
+.inv{margin:12px 14px;background:#12121c;border:1px solid #232338;border-radius:12px;padding:12px}
+.istat{background:rgba(245,158,11,.18);color:#fbbf24;font-size:10px;font-weight:800;padding:3px 8px;border-radius:99px}
+.istat.ok{background:rgba(16,185,129,.18);color:#34d399}
+.ir{display:flex;justify-content:space-between;font-size:11px;padding:5px 0;border-bottom:1px dashed #222236}
+.ir span{color:#a1a1aa}
+.loading{text-align:center;padding:16px;color:#c084fc;font-size:12px;font-weight:700}
+.btn,.btn2{width:100%;border:none;padding:11px;border-radius:9px;font-weight:800;font-size:12px;margin-top:8px;display:block;text-align:center;cursor:pointer}
+.btn{background:#9333ea;color:#fff}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn2{background:#1b1b29;color:#e4e4e7;border:1px solid #303046}
+.ocard{background:#13131e;border:1px solid #202032;border-radius:10px;padding:10px;margin-bottom:8px;font-size:11px}
+.otop{display:flex;justify-content:space-between;margin-bottom:4px}
+.bw{background:rgba(245,158,11,.18);color:#fbbf24;font-size:9px;padding:2px 6px;border-radius:99px}
+.bd{background:rgba(16,185,129,.18);color:#34d399;font-size:9px;padding:2px 6px;border-radius:99px}
+.empty{text-align:center;padding:30px;color:#71717a;font-size:12px}
+.bnav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:450px;background:#101018;border-top:1px solid #1e1e2e;display:grid;grid-template-columns:repeat(4,1fr);z-index:40}
+.bnav button{background:none;border:none;color:#8b8b9e;padding:14px 0;font-size:14px;font-weight:700;cursor:pointer;min-height:52px;letter-spacing:.3px}
+.bnav button.on{color:#c084fc}
+.dash-head{display:flex;gap:8px;margin-bottom:10px}
+.dash-head button{flex:1;background:#181826;border:1px solid #2c2c40;color:#d4d4d8;padding:8px;border-radius:8px;font-size:11px;font-weight:700;cursor:pointer}
+.dash-head button.pri{background:#9333ea;border-color:#9333ea;color:#fff}
+.dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.stat-card{background:#13131e;border:1px solid #202032;border-radius:10px;padding:10px}
+.stat-card small{font-size:10px;color:#a1a1aa;display:block}
+.stat-card b{font-size:15px;color:#c084fc;display:block;margin-top:2px}
+.stat-card.ok b{color:#34d399}
+.stat-card.warn b{color:#fbbf24}
+.top-games{background:#13131e;border:1px solid #202032;border-radius:10px;padding:10px;margin-bottom:10px;font-size:11px}
+.top-games h4{font-size:12px;color:#c084fc;margin-bottom:6px}
+.tg-row{padding:5px 0;border-bottom:1px dashed #222236}
+.tg-row:last-child{border-bottom:none}
+.tg-top{display:flex;justify-content:space-between;align-items:center}
+.tg-top b{font-size:11px;color:#e4e4e7}
+.tg-top span{font-size:10px;color:#a1a1aa}
+.tg-progress{height:5px;background:#1d1d2c;border-radius:99px;overflow:hidden;margin-top:4px}
+.tg-progress i{display:block;height:100%;background:#9333ea}
+.dash-bar{display:flex;gap:6px;overflow-x:auto;margin-bottom:8px}
+.dash-bar button{background:#181826;border:1px solid #2c2c40;color:#d4d4d8;padding:5px 9px;border-radius:8px;font-size:10px;font-weight:700;white-space:nowrap;cursor:pointer}
+.dash-bar button.on{background:#9333ea;border-color:#9333ea;color:#fff}
+.adm-actions{display:flex;gap:6px;margin-top:8px}
+.adm-actions button{flex:1;background:#1b1b29;border:1px solid #303046;color:#e4e4e7;padding:6px;border-radius:7px;font-size:10px;font-weight:700;cursor:pointer}
+.adm-actions button.ok{background:rgba(16,185,129,.18);border-color:#10b981;color:#34d399}
+.adm-actions button.warn{background:rgba(245,158,11,.18);border-color:#f59e0b;color:#fbbf24}
+.adm-actions button.del{background:rgba(239,68,68,.15);border-color:#ef4444;color:#fca5a5}
+.ocard .inp{width:100%;box-sizing:border-box;background:#e8f0ff;color:#171721;border:1px solid #34344a;border-radius:10px;padding:11px;font:inherit;margin-top:4px}.sim-warn{background:rgba(245,158,11,.15);border:1px solid #f59e0b;color:#fbbf24;font-size:10px;padding:8px;border-radius:8px;margin-top:8px;line-height:1.4}
+#js-error{position:sticky;top:0;z-index:99;margin:0}
+
+.account-wrap{padding:26px 16px 30px}
+.account-card{background:#141419;border:1px solid #292932;border-radius:22px;padding:28px 20px 24px}
+.account-card h2{font-size:clamp(25px,7vw,34px);line-height:1.18;font-weight:850;letter-spacing:-1px;color:#f5f3ef}
+.account-sub{font-size:15px;line-height:1.55;color:#b8b6b4;margin:14px 0 24px}
+.account-card label{display:block;color:#c5c2be;font-size:14px;font-weight:600;margin:18px 0 8px}
+.account-input{width:100%;height:54px;border:1.5px solid #373740;border-radius:13px;background:#101014;color:#fff;padding:0 14px;font-size:15px;outline:none}
+.account-input:focus{border-color:#9333ea}
+.password-wrap{position:relative}
+.password-wrap .account-input{padding-right:76px}
+.show-pass{position:absolute;right:12px;top:0;height:54px;border:0;background:transparent;color:#c9c6c3;font-size:14px;font-weight:600;padding:0 4px}
+.account-primary,.account-google{width:100%;height:58px;border-radius:13px;font-size:16px;font-weight:750;margin-top:18px}
+.account-primary{background:#254fdb;color:#fff;border:0}
+.account-google{background:transparent;border:1.5px solid #373740;color:#f1efeb;margin-top:12px}
+.account-register{text-align:center;color:#e8e5e1;font-size:14px;margin-top:24px}
+.account-register button{background:none;border:0;border-bottom:1px solid #eee;color:#f5f3ef;font-size:14px;font-weight:700;padding:0 1px}
+.account-help{text-align:center;color:#b8b6b4;font-size:14px;line-height:1.55;margin:18px 8px 0}
+.account-help a{color:#f2efeb;text-decoration:underline}
+.account-message{margin-top:14px;padding:10px;border:1px solid #7450a2;background:#241b31;border-radius:10px;color:#e9d5ff;font-size:12px;line-height:1.45}
+.order-page{padding:24px 16px 34px}
+.order-crumb{font-size:14px;color:#a1a1aa;margin-bottom:28px}
+.order-crumb span{color:#c084fc;margin:0 8px}
+.order-title{font-size:30px;line-height:1.15;font-weight:850;letter-spacing:-.8px;margin-bottom:12px;color:#f5f3ef}
+.order-desc{font-size:16px;line-height:1.5;color:#b9b5af;margin-bottom:26px}
+.order-search-card{background:#14141f;border:1px solid #29293d;border-radius:20px;padding:22px 18px 18px;margin-bottom:48px}
+.order-search-card label{display:block;color:#c7c2bc;font-size:15px;font-weight:600;margin-bottom:10px}
+.order-search-input{width:100%;height:58px;border:1.5px solid #37374a;border-radius:13px;background:#101014;color:#fff;padding:0 14px;font-size:17px;outline:none}
+.order-search-input:focus{border-color:#9333ea}
+.order-search-input::placeholder{color:#89859a}
+.order-search-btn{width:100%;height:58px;border:0;border-radius:13px;background:#7e22ce;color:#fff;font-size:17px;font-weight:750;margin-top:14px}
+.order-search-result{font-size:13px;line-height:1.5;color:#d8b4fe;margin-top:12px}
+.order-prev-title{font-size:23px;font-weight:850;letter-spacing:-.4px;margin-bottom:10px}
+.order-prev-desc{font-size:14px;line-height:1.55;color:#9994a8;margin-bottom:18px}
+.order-prev-desc a{color:#c084fc;text-decoration:underline}
+#v-pesanan #olist .ocard{background:#14141f;border:1px solid #29293d;border-radius:18px;padding:16px;margin-bottom:10px}
+#v-pesanan #olist .ocard b[style*="color"]{color:#c084fc!important}
+</style>
+</head>
+<body>
+<div class="app">
+<div id="js-error" class="err hide"></div>
+
+<div id="topbar" class="top">
+  <div class="brand" onclick="go('beranda')">
+    <div class="blogo">
+      <img src="https://i.postimg.cc/ZYP3p5RM/file-000000002ce08211a9ebc3b295b7a22d.png" alt="Gengar Topup">
+    </div>
+    <div class="btxt">
+      <h1>GENGAR TOPUP<span>,ID</span></h1>
+      <p>INSTANT & TERMURAH</p>
+    </div>
+  </div>
+  <div style="display:flex;align-items:center;gap:6px">
+    <select id="countrySelect" class="country-select" aria-label="Pilih negara" onchange="selectCountry(this.value)">
+      <option value="" selected>🌐 Pilih Negara</option>
+      <option value="ID">🇮🇩 Indonesia</option>
+      <option value="MY">🇲🇾 Malaysia</option>
+      <option value="SG">🇸🇬 Singapura</option>
+      <option value="PH">🇵🇭 Filipina</option>
+      <option value="TH">🇹🇭 Thailand</option>
+      <option value="VN">🇻🇳 Vietnam</option>
+    </select>
+    <button type="button" class="pill" onclick="go('pesanan')">Pesanan</button>
+  </div>
+</div>
+
+<section id="v-beranda">
+  <div class="hero">
+    <div class="banner" id="bannerBox">
+      <div class="banner-track" id="bannerTrack">
+        <div class="banner-slide">
+          <img src="https://i.postimg.cc/MKh6dyvc/44a14dfe2731c6cd11b173877182a41eaf175cc7162385f4833ed7737a9b6b55.png" alt="Banner 1">
+        </div>
+        <div class="banner-slide">
+          <img src="https://i.postimg.cc/MpCnMCyb/file-0000000051008207813ffa6ec1d557f0.png" alt="Banner 2">
+        </div>
+        <div class="banner-slide">
+          <img src="https://i.postimg.cc/4xL1DxR4/file-00000000c5988207843a260fba73435c.png" alt="Banner 3">
+        </div>
+      </div>
+      <div class="bdots" id="bdots"></div>
+    </div>
+    <h2>Top Up Game, <span>Proses Instan 24 Jam</span></h2>
+    <p>Proses otomatis via server panel</p>
+    <div class="sbox">
+      <input id="q" placeholder="Cari game..." oninput="renderHome()">
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h"><h3>Kategori</h3><span>Pilih Game</span></div>
+    <div class="cats" id="cats1"></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h"><h3>Top Up Game</h3><span id="cnt1">15 Produk</span></div>
+    <div class="grid" id="grid1"></div>
+  </div>
+
+  <div class="finfo">
+    <b>GENGAR TOPUP,ID</b><br>
+    QRIS: Zzeeel Storex (ID1026493005239)<br>
+    Proses cepat, aman, dan otomatis 24 jam.
+  </div>
+</section>
+
+
+<section id="v-product" class="hide">
+  <div class="phead">
+    <button type="button" class="back" onclick="go('beranda')">←</button>
+    <div class="phinfo"><h3 id="ph-t">Game</h3><p>Pengiriman Otomatis</p></div>
+  </div>
+  <div class="gdetail">
+    <img id="p-img" src="" alt="logo">
+    <div class="gtxt"><h2 id="p-title">Game</h2><p id="p-cat">Kategori</p></div>
+  </div>
+  <div class="box">
+    <div class="st"><span class="sn">1</span>Masukkan User ID</div>
+    <div class="irow">
+      <input id="uid" class="inp" placeholder="User ID (angka)" inputmode="numeric">
+      <input id="zid" class="inp" style="width:85px" placeholder="Zone" inputmode="numeric">
+    </div>
+    <button type="button" class="mini" onclick="fillID()">Isi Contoh ID</button>
+    <div id="err-uid" class="err hide"></div>
+  </div>
+  <div class="box">
+    <div class="st"><span class="sn">2</span>Pilih Nominal</div>
+    <div class="ngrid" id="noms"></div>
+  </div>
+  <div class="box">
+    <div class="st"><span class="sn">3</span>Pilih Pembayaran</div>
+    <div class="pgrid" id="pays">
+      <button type="button" class="pay on" data-p="QRIS" onclick="pickPay('QRIS')"><b>QRIS</b><small>Zzeeel Storex</small></button>
+      <button type="button" class="pay" data-p="DANA" onclick="pickPay('DANA')"><b>DANA</b><small>E-Wallet</small></button>
+      <button type="button" class="pay" data-p="COD" onclick="pickPay('COD')"><b>COD</b><small>Bayar saat disetujui admin</small></button>
+    </div>
+    <div id="cod-name-box" class="cod-name hide">
+      <label for="cod-buyer-name">Nama pembeli (wajib diisi)</label>
+      <input id="cod-buyer-name" type="text" maxlength="80" autocomplete="name" placeholder="Masukkan nama lengkap">
+      <small style="display:block;color:#fbbf24;font-size:10px;margin-top:6px">Admin akan mencocokkan nama pembeli. Nama yang tidak dikenali harus ditolak oleh server/admin.</small>
+    </div>
+  </div>
+  <div class="finfo">User ID kosong / huruf / 000000 ditolak server.</div>
+  <div class="cbar">
+    <div><small>Total</small><br><b id="p-total">Rp 0</b></div>
+    <button type="button" class="buy" id="btn-buy" onclick="submitOrder()">Beli Sekarang</button>
+  </div>
+</section>
+
+<section id="v-invoice" class="hide">
+  <div class="phead">
+    <button type="button" class="back" onclick="go('pesanan')">←</button>
+    <div class="phinfo"><h3>Detail Pesanan</h3><p style="color:#c084fc">Otomatis</p></div>
+  </div>
+  <div class="inv">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <small style="font-size:10px;color:#a1a1aa">Order ID</small>
+        <div id="i-id" style="font-weight:800">-</div>
+      </div>
+      <span id="i-badge" class="istat">MENUNGGU PEMBAYARAN</span>
+    </div>
+    <div style="margin-top:8px;border-top:1px solid #222236;padding-top:4px">
+      <div class="ir"><span>Produk</span><b id="i-game">-</b></div>
+      <div class="ir"><span>Nominal</span><b id="i-nom">-</b></div>
+      <div class="ir"><span>User ID</span><b id="i-target">-</b></div>
+      <div class="ir"><span>Metode</span><b id="i-pay">-</b></div>
+      <div id="i-buyer-row" class="ir hide"><span>Nama pembeli</span><b id="i-buyer-name">-</b></div>
+      <div class="ir"><span>Total</span><b id="i-price" style="color:#c084fc">Rp 0</b></div>
+      <div id="sn-row" class="ir hide"><span>Kode SN</span><b id="i-sn" style="color:#34d399">-</b></div>
+    </div>
+    <div id="i-sim" class="sim-warn hide"></div>
+    <div id="load-box" class="loading hide">Memproses...</div>
+    <div id="qris-box" style="margin-top:10px;background:#fff;color:#000;border-radius:10px;padding:10px;text-align:center">
+      <div style="display:flex;justify-content:space-between;font-weight:900;font-size:12px">
+        <span>QRIS</span><span style="color:#b91c1c">GPN</span>
+      </div>
+      <h4 style="font-size:14px;font-weight:800;margin-top:4px">Zzeeel Storex</h4>
+      <p style="font-size:10px">NMID: ID1026493005239 - A01</p>
+      <div style="font-size:22px;font-weight:900;color:#b91c1c;margin:8px 0 2px" id="qris-nom">Rp 0</div>
+      <p style="font-size:9px;color:#666;margin-bottom:6px">Transfer TEPAT sesuai nominal</p>
+      <div style="width:100%;max-width:360px;margin:8px auto;border:1px solid #ddd;border-radius:10px;overflow:hidden;background:#fff">
+        <img src="https://i.postimg.cc/Tw7Kc5VM/qr-ID1026493005239-05-11-26-1793868854-1793868854898.jpg" style="display:block;width:100%;height:auto;object-fit:contain" alt="QRIS">
+      </div>
+      <p style="font-size:10px;font-weight:700">SATU QRIS UNTUK SEMUA</p>
+    </div>
+    <div id="dana-box" class="hide" style="margin-top:10px;background:#171421;color:#fff;border:1px solid #493064;border-radius:10px;padding:14px">
+      <div style="font-size:13px;font-weight:900;margin-bottom:9px">💳 PAYMENT DANA</div>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+        <b id="dana-number" style="font-size:16px;letter-spacing:.3px">08318772770</b>
+        <button type="button" onclick="copyDanaNumber()" aria-label="Salin nomor DANA" title="Salin nomor DANA" style="flex:0 0 36px;width:36px;height:36px;border:1px solid #777;border-radius:8px;background:#242431;color:#fff;font-size:18px;font-weight:800">▢</button>
+      </div>
+      <div style="font-size:12px;color:#d4d4d8;margin-top:8px">👤 A/N : MOCH SOCHXX</div>
+    </div>
+    <div style="margin-top:12px;background:#171421;border:1px solid #493064;border-radius:10px;padding:12px">
+      <b style="font-size:12px;color:#e9d5ff">Upload Bukti Pembayaran (Wajib)</b>
+      <p style="font-size:10px;color:#aaa;margin:4px 0 8px">Pilih foto bukti pembayaran dari galeri. Pesanan tidak dianggap lunas sebelum diverifikasi admin.</p>
+      <input id="payment-proof" type="file" accept="image/*" required style="display:block;width:100%;font-size:11px;color:#ddd">
+      <img id="proof-preview" class="hide" alt="Preview bukti pembayaran" style="display:block;max-width:100%;max-height:220px;object-fit:contain;margin:10px auto 0;border-radius:8px">
+      <div id="proof-error" class="err hide" style="margin-top:7px"></div>
+    </div>
+    <button type="button" id="btn-paid" class="btn" onclick="bayarDanKirim()">Kirim Bukti Pembayaran</button>
+    <button type="button" id="btn-orders" class="btn2 hide" onclick="go('pesanan')">Lihat Pesanan</button>
+  </div>
+</section>
+
+<section id="v-pesanan" class="hide">
+  <div class="order-page">
+    <div class="order-crumb">Beranda <span>›</span> Pesanan saya</div>
+    <h2 class="order-title">Pesanan</h2>
+    <p class="order-desc">Lacak dengan kode pesanan yang diawali FF.</p>
+
+    <div class="order-search-card">
+      <label for="order-track-code">Kode pesanan atau ID tujuan kamu</label>
+      <input id="order-track-code" class="order-search-input" type="text" placeholder="FFXXXXXXXXXXXX">
+      <button class="order-search-btn" type="button" onclick="searchOrderTracking()">Cari</button>
+      <div id="order-track-result" class="order-search-result hide"></div>
+    </div>
+
+    <h3 class="order-prev-title">Sebelumnya</h3>
+    <p class="order-prev-desc">Tersimpan di perangkat ini — tanpa perlu login. <a href="#" onclick="go('akun');return false;">Masuk</a> supaya riwayat dan saldonya ikut pindah saat ganti HP.</p>
+    <div id="olist"></div>
+  </div>
+</section>
+
+<section id="v-akun" class="hide">
+  <div class="account-wrap">
+    <div class="account-card">
+      <h2>Masuk ke akunmu</h2>
+      <p class="account-sub">Masuk untuk melihat profil, riwayat pesanan, dan saldo koin.</p>
+
+      <form id="account-form" onsubmit="event.preventDefault(); accountNotice('Login akun belum diaktifkan. Backend autentikasi perlu disambungkan terlebih dahulu.');">
+        <label for="account-username">Username</label>
+        <input id="account-username" class="account-input" type="text" autocomplete="username" placeholder="Masukkan username">
+
+        <label for="account-password">Sandi</label>
+        <div class="password-wrap">
+          <input id="account-password" class="account-input" type="password" autocomplete="current-password" placeholder="Masukkan sandi">
+          <button type="button" class="show-pass" onclick="toggleAccountPassword()">Lihat</button>
+        </div>
+
+        <button class="account-primary" type="submit">Masuk</button>
+        <button class="account-google" type="button" onclick="accountNotice('Login Google belum diaktifkan. Perlu konfigurasi Google OAuth di backend.');">Masuk dengan Google</button>
+        <p class="account-register">Belum punya akun? <button type="button" onclick="accountNotice('Pendaftaran akun belum diaktifkan. Backend autentikasi perlu disiapkan terlebih dahulu.');">Daftar</button></p>
+        <div id="account-message" class="account-message hide" role="status"></div>
+      </form>
+    </div>
+    <div id="account-profile" class="hide" style="margin-top:0">
+      <div style="background:#141419;border-radius:20px;padding:18px;display:flex;align-items:center;gap:14px;margin-bottom:16px">
+        <div id="profile-avatar" style="width:68px;height:68px;border-radius:50%;background:#292338;display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:900;color:#d8b4fe">U</div>
+        <div style="min-width:0"><b id="profile-name" style="font-size:18px">Pengguna</b><p id="profile-email" style="font-size:13px;color:#aaa;margin-top:5px;overflow-wrap:anywhere">-</p></div>
+      </div>
+      <div style="background:#141419;border-radius:18px;overflow:hidden">
+        <button type="button" class="btn2" style="border:0;border-radius:0;text-align:left;padding:17px" onclick="accountNotice('Pusat bantuan: hubungi admin melalui WhatsApp atau email.')">❔　Pusat bantuan　›</button>
+        <button type="button" class="btn2" style="border:0;border-top:1px solid #292932;border-radius:0;text-align:left;padding:17px" onclick="showAccountDocument('Syarat & Ketentuan')">▤　Syarat & Ketentuan　›</button>
+        <button type="button" class="btn2" style="border:0;border-top:1px solid #292932;border-radius:0;text-align:left;padding:17px" onclick="showAccountDocument('Kebijakan Privasi')">ⓘ　Kebijakan Privasi　›</button>
+        <div style="padding:17px;border-top:1px solid #292932;color:#aaa">▣　Versi aplikasi <span style="float:right">1.1.0</span></div>
+      </div>
+      <button type="button" class="btn2" style="margin-top:14px;color:#f87171" onclick="accountLogout()">⇥　Keluar</button>
+    </div>
+    <div id="account-document" class="account-message hide"></div>
+    <p class="account-help">Lupa sandi? Hubungi admin melalui WhatsApp untuk meminta bantuan reset.</p>
+    <div class="ocard" style="margin:14px 0 0">
+      <b style="color:#c084fc">Area Khusus Admin</b>
+      <p style="color:#a1a1aa;margin-top:5px;line-height:1.5">Masuk ke dashboard untuk mencoba pengaturan harga, produk, dan status pesanan. Mode ini hanya pratinjau di perangkat ini.</p>
+      <button type="button" class="btn" onclick="go('admin')">Buka Dashboard Admin</button>
+    </div>
+  </div>
+</section>
+
+<section id="v-admin" class="hide">
+  <div class="phead">
+    <button type="button" class="back" onclick="go('beranda')">←</button>
+    <div class="phinfo"><h3>Dashboard Admin</h3><p style="color:#c084fc">Khusus Pemilik</p></div>
+  </div>
+  <div class="sec">
+    <div class="ocard" id="adm-login">
+      <b style="color:#c084fc">Masuk Admin</b>
+      <input type="password" id="adm-pass" class="inp" style="margin-top:8px" placeholder="Kata sandi">
+      <button type="button" class="btn" onclick="loginAdmin()">Masuk Dashboard</button>
+      <div id="adm-err" class="err hide"></div>
+    </div>
+    <div id="adm-list" class="hide">
+      <div class="dash-head">
+        <button type="button" onclick="loadAdminOrders()">Refresh</button>
+        <button type="button" class="pri" onclick="logoutAdmin()">Keluar Admin</button>
+      </div>
+      <div class="sim-warn">MODE PRATINJAU: pengaturan di bawah tersimpan hanya di perangkat/browser ini. Login dan perubahan belum aman untuk penggunaan publik sampai backend dipasang.</div>
+      <div class="dash-grid" id="dash-stats"></div>
+      <div class="top-games" id="dash-chart-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <h4 style="margin:0">Grafik Transaksi</h4><small style="color:#a1a1aa">7 hari terakhir</small>
+        </div>
+        <canvas id="dash-chart" height="180" style="width:100%;display:block"></canvas>
+        <div id="dash-chart-note" style="font-size:10px;color:#a1a1aa;margin-top:6px">Grafik mengikuti tanggal pesanan yang tersedia.</div>
+      </div>
+      <div class="top-games" id="dash-top"></div>
+      <div class="ocard" style="margin-bottom:10px">
+        <b style="color:#c084fc">Kelola Harga & Produk</b>
+        <label style="display:block;color:#a1a1aa;font-size:11px;margin:10px 0 5px">Pilih game</label>
+        <select id="adm-game" class="inp" onchange="adminRefreshNominals()"></select>
+        <label style="display:block;color:#a1a1aa;font-size:11px;margin:10px 0 5px">Pilih produk / nominal</label>
+        <select id="adm-nominal" class="inp" onchange="adminLoadPrice()"></select>
+        <label style="display:block;color:#a1a1aa;font-size:11px;margin:10px 0 5px">Harga (Rupiah)</label>
+        <input id="adm-price" class="inp" type="number" min="1" placeholder="Contoh: 15000">
+        <button type="button" class="btn" style="margin-top:8px" onclick="adminSavePrice()">Simpan Harga</button>
+        <div style="height:1px;background:#29293b;margin:14px 0"></div>
+        <b style="color:#c084fc">Tambah produk / nominal</b>
+        <input id="adm-new-name" class="inp" style="margin-top:8px" placeholder="Nama produk, contoh: 100 Diamonds">
+        <input id="adm-new-price" class="inp" style="margin-top:8px" type="number" min="1" placeholder="Harga Rupiah">
+        <button type="button" class="btn" style="margin-top:8px" onclick="adminAddProduct()">+ Tambahkan Produk</button>
+        <div id="adm-product-msg" class="account-message hide" style="margin-top:8px"></div>
+      </div>
+      <input id="dash-q" class="inp" placeholder="Cari Order ID / Game / User ID..." oninput="renderDashboard()">
+      <div class="dash-bar" id="dash-tabs" style="margin-top:8px"></div>
+      <div id="dash-orders"></div>
+    </div>
+  </div>
+</section>
+
+<nav class="bnav" id="bnav" style="grid-template-columns:repeat(3,1fr)">
+  <button type="button" id="bn-beranda" class="on" onclick="go('beranda')">⌂ Beranda</button>
+  <button type="button" id="bn-pesanan" onclick="go('pesanan')">♧ Pesanan</button>
+  <button type="button" id="bn-akun" onclick="go('akun')">♙ Akun</button>
+</nav>
+</div>
+
+<script>
+window.onerror = function(msg, url, line) {
+  var box = document.getElementById('js-error');
+  if (box) {
+    box.textContent = 'Error JS baris ' + line + ': ' + msg;
+    box.className = 'err';
+  }
+  return false;
+};
+
+var LOGOS = [
+  ['Mobile Legends','MOBA',1707,'https://i.postimg.cc/66nYh9vG/images.jpg',[
+    ['5 Diamonds',1707],['12 Diamonds',3975],['19 Diamonds',6249],['28 Diamonds',9151],
+    ['44 Diamonds',13638],['59 Diamonds',18148],['85 Diamonds',26116],['170 Diamonds',52190],
+    ['240 Diamonds',73828],['296 Diamonds',90826],['408 Diamonds',124955],['568 Diamonds',170273],
+    ['875 Diamonds',261025],['2010 Diamonds',568313],['4830 Diamonds',1365146],
+    ['Weekly Diamond Pass',32250],['Weekly Diamond Pass x2',65282],['Weekly Diamond Pass x3',96750],
+    ['Weekly Diamond Pass x4',130565],['Weekly Diamond Pass x5',163205],['Twilight Pass',169169]
+  ],true],
+  ['Free Fire','Battle Royale',897,'https://i.postimg.cc/6p5cwn1S/images-(1).jpg',[
+    ['5 Diamonds',897],['10 Diamonds',1794],['12 Diamonds',1936],['50 Diamonds',6951],
+    ['55 Diamonds',7848],['70 Diamonds',9296],['80 Diamonds',11090],['100 Diamonds',13903],
+    ['120 Diamonds',16247],['130 Diamonds',18041],['140 Diamonds',18590],['145 Diamonds',19487],
+    ['150 Diamonds',20383],['190 Diamonds',25541],['200 Diamonds',27335],['210 Diamonds',27886],
+    ['280 Diamonds',37179],['355 Diamonds',46472],['420 Diamonds',55769],['500 Diamonds',65958],
+    ['510 Diamonds',67752],['565 Diamonds',74358],['635 Diamonds',83651],['720 Diamonds',92933],
+    ['800 Diamonds',104023],['860 Diamonds',111523],['930 Diamonds',120819],['1000 Diamonds',130113],
+    ['1050 Diamonds',137064],['1075 Diamonds',139405],['1080 Diamonds',140302],['1450 Diamonds',192004],
+    ['2180 Diamonds',287992],['2200 Diamonds',285762],['3640 Diamonds',479965],
+    ['Mingguan Membership',30303],['Bulanan Membership',90909]
+  ],true],
+  ['PUBG Mobile','Battle Royale',17200,'https://i.postimg.cc/02Rb8v23/images-(2).jpg',[
+    ['60 UC',17200],['300 + 25 UC',80000],['600 + 60 UC',174755],
+    ['1500 + 300 UC',403800],['3000 + 850 UC',808600],['6000 + 2100 UC',1618000]
+  ],false],
+  ['Roblox','Sandbox',24700,'https://i.postimg.cc/8zZdYcBR/Screenshot-2026-12-15-19-30-39-59.png',[
+    ['50 Robux',24700],['100 Robux',30100],['300 Robux',89100],['500 Robux',143600],
+    ['800 Robux',168520],['1000 Robux',207130],['2000 Robux',414610],['3000 Robux',657400],
+    ['4500 Robux',907413],['5250 Robux',1001570],['10000 Robux',1878693],
+    ['11000 Robux',2042350],['24000 Robux',4097310]
+  ],false],
+  ['Valorant','FPS',53848,'https://i.postimg.cc/DzSc4Fhy/images-(3).jpg',[
+    ['475 VP',53848],['1000 VP',108200],['1475 VP',162300],['2050 VP',216273],
+    ['2525 VP',270500],['3050 VP',324600],['3650 VP',375919],['4125 VP',429900],
+    ['4650 VP',484000],['5350 VP',537516],['5700 VP',592200],['5825 VP',594100],
+    ['6350 VP',648200],['7400 VP',756400],['9000 VP',915800],['11000 VP',1056778],
+    ['11475 VP',1115800],['12000 VP',1169900],['13050 VP',1278100],['14650 VP',1437500],
+    ['16350 VP',1601700],['22000 VP',2123300]
+  ],false],
+  ['Genshin Impact','RPG',16500,'https://i.postimg.cc/T25kWVqw/images-(4).jpg',[
+    ['60 Genesis Crystals',16500],['300 + 30 Genesis Crystals',81000],
+    ['980 + 110 Genesis Crystals',255000],['1980 + 260 Genesis Crystals',489000],
+    ['3280 + 600 Genesis Crystals',815000],['6480 + 1600 Genesis Crystals',1629000],
+    ['Blessing Welkin Moon',81000]
+  ],false],
+  ['Call of Duty Mobile','FPS',4750,'https://i.postimg.cc/GhkqXb5x/images-(3).jpg',[
+    ['31 CP',4750],['63 CP',9500],['128 CP',19000],['321 CP',47500],['645 CP',95000],
+    ['800 CP',114000],['1373 CP',190000],['2060 CP',285000],['2750 CP',361000],
+    ['3564 CP',475000],['5619 CP',693500],['7656 CP',950000],['15312 CP',2000000],
+    ['38280 CP',5000000],['76560 CP',10000000]
+  ],true],
+  ['Steam Wallet','Voucher',6278,'https://i.postimg.cc/NfvyK3Rx/Steam-icon-logo-svg.png',[
+    ['Steam Wallet IDR 6.000',6278],['Steam Wallet IDR 8.000',8231],
+    ['Steam Wallet IDR 12.000',12360],['Steam Wallet IDR 45.000',46104],
+    ['Steam Wallet IDR 60.000',61406],['Steam Wallet IDR 90.000',92207],
+    ['Steam Wallet IDR 120.000',122811],['Steam Wallet IDR 250.000',254818],
+    ['Steam Wallet IDR 400.000',407708],['Steam Wallet IDR 600.000',608677]
+  ],false],
+  ['League of Legends','MOBA',15800,'https://i.postimg.cc/VLFNddfS/images-(6).jpg',[
+    ['150 RP',15800],['575 RP',58000],['775 RP',77900],['1380 RP',135300],
+    ['1400 RP',137100],['2800 RP',270500],['2850 RP',275100],['4500 RP',425100],
+    ['5250 RP',492000],['6500 RP',599000],['10000 RP',886300],['13500 RP',1159200]
+  ],false],
+  ['eFootball','Olahraga',88760,'https://i.postimg.cc/tJN9ZMHw/images-(7).jpg',[
+    ['500 Coins - iOS',88760],['750 Coins - iOS',145600],['1000 Coins - iOS',159768],
+    ['1040 Coins - iOS',182000],['2000 Coins - iOS',301784],['3000 Coins - iOS',426048],
+    ['3250 Coins - iOS',546000],['5000 Coins - iOS',692327],['5700 Coins - iOS',910000],
+    ['10000 Coins - iOS',1313468],['12800 Coins - iOS',1820000],['15000 Coins - iOS',1952539]
+  ],false],
+  ['Arena of Valor','MOBA',9500,'https://i.postimg.cc/FFyrB7JS/images-(8).jpg',[
+    ['40 Vouchers',9500],['90 Vouchers',19000],['230 Vouchers',47500],
+    ['470 Vouchers',95000],['950 Vouchers',190000],['1430 Vouchers',285000],
+    ['2390 Vouchers',475000]
+  ],false],
+  ['Clash of Clans','Sandbox',91000,'https://i.postimg.cc/jdvsRmct/images-(9).jpg',[
+    ['500 Gems',91000],['1200 Gems',182000],['2500 Gems',364000],
+    ['6500 Gems',910000],['14000 Gems',1820000],['Gold Pass',127400],
+    ['Package 5$',91000],['Package 10$',182000],['Package 20$',364000],
+    ['Package 50$',910000],['Package 100$',1820000]
+  ],false],
+  ['Honkai Star Rail','RPG',16500,'https://i.postimg.cc/yN3BXdHg/images-(11).jpg',[
+    ['60 Oneiric Shard',16500],['300 + 30 Oneiric Shard',81000],
+    ['980 + 110 Oneiric Shard',255000],['1980 + 260 Oneiric Shard',489000],
+    ['3280 + 600 Oneiric Shard',815000],['6480 + 1600 Oneiric Shard',1629000],
+    ['Express Supply Pass',81000]
+  ],false],
+  ['FC Mobile','Olahraga',6600,'https://i.postimg.cc/qRfrmTB0/images-(10).jpg',[
+    ['40 FC Points',6600],['100 FC Points',16100],['520 FC Points',79500],
+    ['1070 FC Points',160000],['2200 FC Points',331000],['5750 FC Points',803700],
+    ['12000 FC Points',1608300],['39 Silver',6600],['99 Silver',16100],
+    ['499 Silver',79500],['999 Silver',160000],['1999 Silver',331000],
+    ['4999 Silver',803700],['9999 Silver',1608300]
+  ],false],
+  ['Free Fire Max','Battle Royale',897,'https://i.postimg.cc/MGgmy4Z9/images-(2).jpg',[
+    ['5 Diamonds',897],['10 Diamonds',1794],['12 Diamonds',1936],['50 Diamonds',6951],
+    ['55 Diamonds',7848],['70 Diamonds',9296],['80 Diamonds',11090],['100 Diamonds',13903],
+    ['120 Diamonds',16247],['130 Diamonds',18041],['140 Diamonds',18590],['145 Diamonds',19487],
+    ['150 Diamonds',20383],['190 Diamonds',25541],['200 Diamonds',27335],['210 Diamonds',27886],
+    ['280 Diamonds',37179],['355 Diamonds',46472],['420 Diamonds',55769],['500 Diamonds',65958],
+    ['510 Diamonds',67752],['565 Diamonds',74358],['635 Diamonds',83651],['720 Diamonds',92933],
+    ['800 Diamonds',104023],['860 Diamonds',111523],['930 Diamonds',120819],['1000 Diamonds',130113],
+    ['1050 Diamonds',137064],['1075 Diamonds',139405],['1080 Diamonds',140302],['1450 Diamonds',192004],
+    ['2180 Diamonds',287992],['2200 Diamonds',285762],['3640 Diamonds',479965],
+    ['Mingguan Membership',30303],['Bulanan Membership',90909]
+  ],true]
+];
+
+var cats = ['Semua','MOBA','Battle Royale','FPS','RPG','Sandbox','Voucher','Olahraga'];
+var curCat = 'Semua', curGame = null, curNom = null, curPay = 'QRIS';
+var activeOrder = null, orders = [], submitting = false;
+var adminOrders = [], dashFilter = 'SEMUA', adminMode = 'local', adminPass = '';
+// Password admin hanya diverifikasi oleh backend Vercel.
+var LS_ORDERS = 'gengar_orders_v1';
+var LS_CATALOG = 'gengar_catalog_preview_v1';
+function loadCatalogPreview(){
+  try {
+    var saved=JSON.parse(localStorage.getItem(LS_CATALOG)||'{}');
+    for(var i=0;i<LOGOS.length;i++) if(saved[LOGOS[i][0]] && Array.isArray(saved[LOGOS[i][0]])) LOGOS[i][4]=saved[LOGOS[i][0]];
+  } catch(e) {}
+}
+function saveCatalogPreview(){
+  var data={}; for(var i=0;i<LOGOS.length;i++) data[LOGOS[i][0]]=LOGOS[i][4];
+  try{localStorage.setItem(LS_CATALOG,JSON.stringify(data));}catch(e){}
+}
+
+function loadOrders() {
+  try { orders = JSON.parse(localStorage.getItem(LS_ORDERS) || '[]'); }
+  catch (e) { orders = []; }
+  if (!Array.isArray(orders)) orders = [];
+}
+function saveOrders() {
+  try { localStorage.setItem(LS_ORDERS, JSON.stringify(orders)); } catch (e) {}
+}
+
+function checkAdminHash() {
+  if (location.hash === '#admin') {
+    go('admin');
+    if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+    else location.hash = '';
+  }
+}
+window.addEventListener('hashchange', checkAdminHash);
+window.addEventListener('resize', function(){ if (!document.getElementById('v-admin').classList.contains('hide')) renderAdminChart(); });
+
+function go(v) {
+  var vs = ['beranda','product','invoice','pesanan','akun','admin'];
+  for (var i = 0; i < vs.length; i++) {
+    var el = document.getElementById('v-' + vs[i]);
+    if (el) el.className = (vs[i] === v) ? '' : 'hide';
+  }
+  var tb = document.getElementById('topbar');
+  if (tb) tb.style.display = (v === 'product' || v === 'invoice' || v === 'admin') ? 'none' : 'flex';
+  var bn = document.getElementById('bnav');
+  if (bn) bn.style.display = (v === 'product' || v === 'admin') ? 'none' : 'grid';
+  var ts = ['beranda','pesanan','akun'];
+  for (var j = 0; j < ts.length; j++) {
+    var b = document.getElementById('bn-' + ts[j]);
+    if (b) b.className = (ts[j] === v) ? 'on' : '';
+  }
+  if (v === 'pesanan') { renderOrders(); syncPendingOrders(); }
+  if (v === 'akun') checkServerStatus();
+}
+
+function renderCats(id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  var h = '';
+  for (var i = 0; i < cats.length; i++) {
+    h += '<button type="button" class="' + (cats[i] === curCat ? 'on' : '') + '" onclick="setCat(\'' + cats[i] + '\')">' + cats[i] + '</button>';
+  }
+  el.innerHTML = h;
+}
+function setCat(c) {
+  curCat = c;
+  renderCats('cats1');
+  renderHome();
+}
+function tile(g, i) {
+  return '<div class="tile" onclick="openGame(' + i + ')">' +
+    '<div class="tile-art">' + (g[5] ? '<span class="hot">HOT</span>' : '') +
+    '<img src="' + g[3] + '" alt="' + g[0] + '"></div>' +
+    '<h4>' + g[0] + '</h4>' +
+    '<small>Rp ' + g[2].toLocaleString('id-ID') + '</small></div>';
+}
+function filter(q) {
+  var r = []; q = (q || '').toLowerCase();
+  for (var i = 0; i < LOGOS.length; i++) {
+    var g = LOGOS[i];
+    if ((curCat === 'Semua' || g[1] === curCat) && g[0].toLowerCase().indexOf(q) >= 0) {
+      r.push([g, i]);
+    }
+  }
+  return r;
+}
+function renderHome() {
+  var grid = document.getElementById('grid1');
+  if (!grid) return;
+  var qEl = document.getElementById('q');
+  var list = filter(qEl ? qEl.value : '');
+  var h = '';
+  for (var i = 0; i < list.length; i++) h += tile(list[i][0], list[i][1]);
+  grid.innerHTML = h || '<div class="empty" style="grid-column:span 3">Tidak ditemukan.</div>';
+  var cnt = document.getElementById('cnt1');
+  if (cnt) cnt.textContent = list.length + ' Produk';
+}
+function renderKatalog() {
+  var grid = document.getElementById('grid2');
+  if (!grid) return;
+  var list = filter('');
+  var h = '';
+  for (var i = 0; i < list.length; i++) h += tile(list[i][0], list[i][1]);
+  grid.innerHTML = h || '<div class="empty" style="grid-column:span 3">Tidak ditemukan.</div>';
+  var cnt = document.getElementById('cnt2');
+  if (cnt) cnt.textContent = list.length + ' Produk';
+}
+function selectCountry(code) {
+  var select = document.getElementById('countrySelect');
+  if (!select) return;
+  if (!code) {
+    select.value = '';
+    return;
+  }
+  var option = select.options[select.selectedIndex];
+  if (option) select.title = 'Negara dipilih: ' + option.text;
+}
+function openGame(i) {
+  curGame = LOGOS[i];
+  curNom = curGame[4][0];
+  curPay = 'QRIS';
+  var cb=document.getElementById('cod-buyer-name'); if(cb) cb.value='';
+  var cbox=document.getElementById('cod-name-box'); if(cbox) cbox.className='cod-name hide';
+  document.getElementById('ph-t').textContent = curGame[0];
+  document.getElementById('p-title').textContent = curGame[0];
+  document.getElementById('p-cat').textContent = 'Kategori: ' + curGame[1];
+  document.getElementById('p-img').src = curGame[3];
+  document.getElementById('uid').value = '';
+  document.getElementById('zid').value = '';
+  document.getElementById('err-uid').className = 'err hide';
+  renderNoms();
+  syncPay();
+  syncTotal();
+  go('product');
+}
+function fillID() {
+  document.getElementById('uid').value = '123456789';
+  document.getElementById('zid').value = '1234';
+  document.getElementById('err-uid').className = 'err hide';
+}
+function renderNoms() {
+  var h = '';
+  for (var i = 0; i < curGame[4].length; i++) {
+    var n = curGame[4][i];
+    h += '<button type="button" class="nom ' + (n[0] === curNom[0] ? 'on' : '') + '" onclick="pickNom(' + i + ')">' +
+         '<b>' + n[0] + '</b><span>Rp ' + n[1].toLocaleString('id-ID') + '</span></button>';
+  }
+  document.getElementById('noms').innerHTML = h;
+}
+function pickNom(i) { curNom = curGame[4][i]; renderNoms(); syncTotal(); }
+function pickPay(p) { curPay = p; syncPay(); var box=document.getElementById('cod-name-box'); if(box) box.className=(p==='COD'?'cod-name':'cod-name hide'); }
+function copyDanaNumber() {
+  var number = '08318772770';
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(number).then(function () {
+      alert('Nomor DANA berhasil disalin.');
+    }).catch(function () {
+      window.prompt('Salin nomor DANA:', number);
+    });
+  } else {
+    window.prompt('Salin nomor DANA:', number);
+  }
+}
+function syncPay() {
+  var b = document.querySelectorAll('#pays .pay');
+  for (var i = 0; i < b.length; i++) {
+    b[i].className = (b[i].getAttribute('data-p') === curPay) ? 'pay on' : 'pay';
+  }
+}
+function syncTotal() {
+  document.getElementById('p-total').textContent = 'Rp ' + curNom[1].toLocaleString('id-ID');
+}
+
+function makeLocalOrder(u, z) {
+  return {
+    id: 'SIM-' + Date.now().toString(36).toUpperCase() + Math.floor(Math.random() * 900 + 100),
+    game: curGame[0],
+    nom: curNom[0],
+    price: curNom[1],
+    uid: u, zid: z, pay: curPay,
+    status: 'MENUNGGU PEMBAYARAN',
+    sn: '', local: true
+  };
+}
+
+function submitOrder() {
+  if (submitting) return;
+  var u = document.getElementById('uid').value.trim();
+  var z = document.getElementById('zid').value.trim();
+  var e = document.getElementById('err-uid');
+
+  if (!/^\d{5,12}$/.test(u)) {
+    e.textContent = 'User ID harus angka 5-12 digit.';
+    e.className = 'err';
+    return;
+  }
+  if (curGame[0] === 'Mobile Legends' && !/^\d{3,6}$/.test(z)) {
+    e.textContent = 'Zone ID wajib angka 3-6 digit.';
+    e.className = 'err';
+    return;
+  }
+  e.className = 'err hide';
+  curBuyerName = '';
+  if (curPay === 'COD') {
+    var nameField=document.getElementById('cod-buyer-name');
+    curBuyerName=(nameField && nameField.value || '').trim().replace(/\s+/g,' ');
+    if (curBuyerName.length < 3) { alert('Nama pembeli wajib diisi minimal 3 karakter untuk COD.'); if(nameField) nameField.focus(); return; }
+  }
+
+  submitting = true;
+  var btn = document.getElementById('btn-buy');
+  if (btn) { btn.disabled = true; btn.textContent = 'Menghubungi server...'; }
+  var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+  var timedOut = false;
+  var timeout = setTimeout(function () {
+    timedOut = true;
+    if (controller) controller.abort();
+  }, 15000);
+
+  function done() {
+    clearTimeout(timeout);
+    submitting = false;
+    if (btn) { btn.disabled = false; btn.textContent = 'Beli Sekarang'; }
+  }
+
+  var options = {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      game: curGame[0], nom: curNom[0], price: curNom[1],
+      uid: u, zid: z, pay: curPay, buyerName: curBuyerName
+    })
+  };
+  if (controller) options.signal = controller.signal;
+
+  fetch('/api/order', options)
+  .then(function (r) {
+    return r.json().catch(function () { return {}; }).then(function (d) {
+      if (!r.ok) throw new Error(d.error || 'Server menolak pesanan (HTTP ' + r.status + ').');
+      if (!d.order) throw new Error(d.error || 'Server tidak mengirim data pesanan.');
+      return d;
+    });
+  })
+  .then(function (d) {
+    activeOrder = d.order;
+    if (curPay === 'COD' && !activeOrder.status) activeOrder.status = 'MENUNGGU PERSETUJUAN COD';
+    orders.unshift(d.order);
+    saveOrders();
+    openInvoice(activeOrder);
+    done();
+  })
+  .catch(function (err) {
+    if (timedOut) {
+      e.textContent = 'Server terlalu lama merespons (15 detik). Coba lagi. Pastikan website dibuka dari alamat hosting yang terhubung ke backend, bukan file HTML lokal.';
+    } else if (err && err.message) {
+      e.textContent = err.message + ' Pastikan website dibuka dari hosting yang terhubung ke backend.';
+    } else {
+      e.textContent = 'Tidak dapat terhubung ke server. Periksa koneksi dan alamat hosting backend.';
+    }
+    e.className = 'err';
+    done();
+  });
+}
+
+function syncOrderFromServer(o) {
+  if (!o || o.local) return;
+  fetch('/api/order/' + encodeURIComponent(o.id))
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (!d || !d.order) return;
+      var cur = null;
+      for (var i = 0; i < orders.length; i++) {
+        if (orders[i].id === o.id) { cur = orders[i]; break; }
+      }
+      if (!cur) return;
+      if (d.order.status === cur.status && d.order.sn === cur.sn) return;
+      Object.assign(cur, d.order);
+      saveOrders();
+      if (activeOrder && activeOrder.id === o.id) {
+        activeOrder = cur;
+        openInvoice(activeOrder);
+      }
+      renderOrders();
+    })
+    .catch(function () {});
+}
+function syncPendingOrders() {
+  for (var i = 0; i < orders.length; i++) {
+    var o = orders[i];
+    if (o.local) continue;
+    if (o.status === 'SUKSES' || o.status === 'GAGAL') continue;
+    syncOrderFromServer(o);
+  }
+}
+
+function openInvoice(o) {
+  activeOrder = o;
+  document.getElementById('i-id').textContent = o.id;
+  document.getElementById('i-game').textContent = o.game;
+  document.getElementById('i-nom').textContent = o.nom;
+  document.getElementById('i-target').textContent = o.uid + (o.zid ? ' (' + o.zid + ')' : '');
+  document.getElementById('i-pay').textContent = o.pay;
+  var buyerRow=document.getElementById('i-buyer-row');
+  if(buyerRow){buyerRow.className=o.pay==='COD'?'ir':'';document.getElementById('i-buyer-name').textContent=o.buyerName||'-';}
+  var proofBox=document.getElementById('payment-proof') ? document.getElementById('payment-proof').parentNode : null;
+  if(proofBox) proofBox.className=o.pay==='COD'?'hide':'';
+  document.getElementById('i-price').textContent = 'Rp ' + Number(o.price).toLocaleString('id-ID');
+
+  var qn = document.getElementById('qris-nom');
+  if (qn) qn.textContent = 'Rp ' + Number(o.price).toLocaleString('id-ID');
+  var qrisBox = document.getElementById('qris-box');
+  var danaBox = document.getElementById('dana-box');
+  if (qrisBox) qrisBox.className = (o.pay === 'QRIS') ? '' : 'hide';
+  if (danaBox) danaBox.className = (o.pay === 'DANA') ? '' : 'hide';
+
+  var b = document.getElementById('i-badge');
+  b.textContent = o.status;
+  b.className = (o.status === 'SUKSES') ? 'istat ok' : 'istat';
+
+  var simEl = document.getElementById('i-sim');
+  if (simEl) {
+    if (o.local && o.status !== 'SUKSES') {
+      simEl.textContent = 'Mode Simulasi: backend belum aktif. Pesanan hanya tersimpan di perangkat ini dan tidak dikirim ke server.';
+      simEl.className = 'sim-warn';
+    } else {
+      simEl.className = 'sim-warn hide';
+    }
+  }
+
+  var bp = document.getElementById('btn-paid');
+  var bo = document.getElementById('btn-orders');
+  var sr = document.getElementById('sn-row');
+  var lb = document.getElementById('load-box');
+
+  if (o.pay === 'COD' && (o.status === 'MENUNGGU PERSETUJUAN COD' || o.status === 'COD_DITERIMA' || o.status === 'COD_DITOLAK')) {
+    bp.className='hide'; bo.className='btn2'; sr.className='ir hide';
+    lb.textContent=o.status==='COD_DITERIMA'?'COD diterima admin. Tunggu konfirmasi proses pesanan.':(o.status==='COD_DITOLAK'?'Pesanan COD ditolak admin. Hubungi bantuan jika perlu.':'Pesanan COD menunggu pemeriksaan nama oleh admin. Jangan lakukan pembayaran sebelum disetujui.');
+    lb.className='loading';
+  } else if (o.status === 'SUKSES') {
+    bp.className = 'hide';
+    bo.className = 'btn2';
+    sr.className = 'ir';
+    document.getElementById('i-sn').textContent = o.sn || '-';
+    lb.className = 'loading hide';
+  } else if (o.status === 'DIPROSES') {
+    bp.className = 'hide';
+    bo.className = 'btn2 hide';
+    sr.className = 'ir hide';
+    lb.textContent = 'Memproses...';
+    lb.className = 'loading';
+  } else if (o.status === 'MENUNGGU VERIFIKASI' || o.status === 'MENUNGGU_VERIFIKASI') {
+    bp.className = 'hide';
+    bo.className = 'btn2';
+    sr.className = 'ir hide';
+    lb.textContent = 'Bukti pembayaran sudah dikirim. Menunggu verifikasi admin.';
+    lb.className = 'loading';
+  } else if (o.status === 'GAGAL') {
+    bp.className = 'btn';
+    bo.className = 'btn2';
+    sr.className = 'ir hide';
+    lb.textContent = 'Gagal: ' + (o.note || 'cek saldo/SKU');
+    lb.className = 'loading';
+  } else {
+    bp.className = 'btn';
+    bo.className = 'btn2 hide';
+    sr.className = 'ir hide';
+    lb.className = 'loading hide';
+  }
+
+  syncOrderFromServer(o);
+  go('invoice');
+}
+
+function bayarDanKirim() {
+  if (!activeOrder) return;
+  var fileInput = document.getElementById('payment-proof');
+  var proofError = document.getElementById('proof-error');
+  var file = fileInput && fileInput.files ? fileInput.files[0] : null;
+
+  if (!file) {
+    proofError.textContent = 'Pilih foto bukti pembayaran terlebih dahulu.';
+    proofError.className = 'err';
+    return;
+  }
+  if (!file.type || file.type.indexOf('image/') !== 0) {
+    proofError.textContent = 'File harus berupa gambar.';
+    proofError.className = 'err';
+    return;
+  }
+  if (file.size > 5 * 1024 * 1024) {
+    proofError.textContent = 'Ukuran foto maksimal 5 MB.';
+    proofError.className = 'err';
+    return;
+  }
+  proofError.className = 'err hide';
+
+  var button = document.getElementById('btn-paid');
+  button.disabled = true;
+  button.textContent = 'Mengirim bukti...';
+  var lb = document.getElementById('load-box');
+  lb.textContent = 'Mengunggah bukti pembayaran...';
+  lb.className = 'loading';
+
+  if (activeOrder.local) {
+    activeOrder.status = 'MENUNGGU VERIFIKASI';
+    activeOrder.proofName = file.name;
+    for (var i = 0; i < orders.length; i++) {
+      if (orders[i].id === activeOrder.id) { orders[i] = activeOrder; break; }
+    }
+    saveOrders();
+    openInvoice(activeOrder);
+    renderOrders();
+    return;
+  }
+
+  var form = new FormData();
+  form.append('proof', file);
+  fetch('/api/pay/' + encodeURIComponent(activeOrder.id), { method: 'POST', body: form })
+    .then(function (r) {
+      return r.json().then(function (d) {
+        if (!r.ok) throw new Error(d.error || 'Gagal mengunggah bukti.');
+        return d;
+      });
+    })
+    .then(function (d) {
+      if (!d.order) throw new Error('Server tidak mengembalikan data pesanan.');
+      activeOrder = d.order;
+      for (var i = 0; i < orders.length; i++) {
+        if (orders[i].id === activeOrder.id) { orders[i] = activeOrder; break; }
+      }
+      saveOrders();
+      openInvoice(activeOrder);
+      renderOrders();
+    })
+    .catch(function (err) {
+      lb.textContent = err.message || 'Gagal mengirim bukti. Coba lagi.';
+      lb.className = 'loading';
+      button.disabled = false;
+      button.textContent = 'Kirim Ulang Bukti';
+      button.className = 'btn';
+    });
+}
+
+var proofInput = document.getElementById('payment-proof');
+if (proofInput) {
+  proofInput.addEventListener('change', function () {
+    var file = this.files && this.files[0];
+    var preview = document.getElementById('proof-preview');
+    if (!file) { preview.src = ''; preview.className = 'hide'; return; }
+    if (file.type && file.type.indexOf('image/') === 0) {
+      preview.src = URL.createObjectURL(file);
+      preview.className = '';
+    }
+  });
+}
+
+function renderOrders() {
+  var box = document.getElementById('olist');
+  if (!box) return;
+  var countLabel = document.getElementById('ocnt');
+  if (countLabel) countLabel.textContent = orders.length + ' Transaksi';
+  if (!orders.length) {
+    box.innerHTML = '<div class="empty">Belum ada pesanan.</div>';
+    return;
+  }
+  var h = '';
+  for (var i = 0; i < orders.length; i++) {
+    var o = orders[i];
+    h += '<div class="ocard" onclick="openInvoice(orders[' + i + '])">' +
+      '<div class="otop"><b>' + o.game + '</b>' +
+      '<span class="' + ((o.status === 'SUDAH DIPROSES' || o.status === 'SUKSES') ? 'bd' : 'bw') + '">' + o.status + '</span></div>' +
+      '<p style="color:#d4d4d8">' + o.nom + ' - ID: ' + o.uid + '</p>' +
+      (o.sn ? '<p style="color:#34d399;font-size:10px">SN: ' + o.sn + '</p>' : '') +
+      '<b style="color:#c084fc">Rp ' + Number(o.price).toLocaleString('id-ID') + '</b></div>';
+  }
+  box.innerHTML = h;
+}
+
+
+function searchOrderTracking() {
+  var field = document.getElementById('order-track-code');
+  var result = document.getElementById('order-track-result');
+  if (!field || !result) return;
+  var query = field.value.trim();
+  result.classList.remove('hide');
+  if (!query) { result.textContent = 'Masukkan kode pesanan terlebih dahulu.'; return; }
+  if (!/^GG[A-F0-9]{24}$/i.test(query)) {
+    result.textContent = 'Format kode pesanan tidak valid. Gunakan kode GG yang diberikan setelah checkout.';
+    return;
+  }
+  result.textContent = 'Mencari pesanan...';
+  fetch('/api/order/' + encodeURIComponent(query))
+    .then(function(r) { return r.json().catch(function(){return {};}).then(function(d){ if(!r.ok) throw new Error(d.error || 'Pesanan tidak ditemukan.'); return d; }); })
+    .then(function(d) {
+      var o = d.order;
+      result.textContent = 'Pesanan ditemukan: ' + (o.game || 'Pesanan') + ' — ' + (o.nom || '') + ' — Status: ' + (o.status || 'Diproses') + (o.sn ? ' — SN: ' + o.sn : '') + '.';
+      for (var i=0;i<orders.length;i++) { if (orders[i].id === o.id) { Object.assign(orders[i], o); saveOrders(); renderOrders(); break; } }
+    })
+    .catch(function(err) { result.textContent = err.message || 'Gagal mencari pesanan. Coba lagi.'; });
+}
+
+function showAccountProfile(user) {
+  // Dipanggil setelah backend autentikasi berhasil memverifikasi sesi pengguna.
+  if (!user || !user.name) return false;
+  document.getElementById('account-form').classList.add('hide');
+  document.querySelector('.account-help').classList.add('hide');
+  document.getElementById('account-profile').classList.remove('hide');
+  document.getElementById('profile-name').textContent = user.name;
+  document.getElementById('profile-email').textContent = user.email || 'Email belum ditambahkan';
+  document.getElementById('profile-avatar').textContent = String(user.name).trim().charAt(0).toUpperCase();
+  return true;
+}
+function accountLogout() {
+  document.getElementById('account-profile').classList.add('hide');
+  document.getElementById('account-form').classList.remove('hide');
+  document.querySelector('.account-help').classList.remove('hide');
+  document.getElementById('account-document').classList.add('hide');
+  accountNotice('Kamu sudah keluar dari tampilan akun.');
+}
+function showAccountDocument(title) {
+  var box=document.getElementById('account-document');
+  box.textContent=title+' Lapakgaming. Isi dokumen resmi perlu dihubungkan dari backend atau halaman kebijakan yang sudah disahkan.';
+  box.classList.remove('hide');
+}
+function accountNotice(message) {
+  var box = document.getElementById('account-message');
+  if (!box) return;
+  box.textContent = message;
+  box.className = 'account-message';
+}
+function toggleAccountPassword() {
+  var field = document.getElementById('account-password');
+  var button = document.querySelector('.show-pass');
+  if (!field || !button) return;
+  field.type = field.type === 'password' ? 'text' : 'password';
+  button.textContent = field.type === 'password' ? 'Lihat' : 'Sembunyikan';
+}
+
+function checkServerStatus() {
+  var el = document.getElementById('server-status');
+  if (!el) return;
+  el.textContent = 'Mengecek...';
+  fetch('/api/health')
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) {
+      if (d && d.ok) {
+        el.textContent = 'Server ONLINE (API aktif)';
+        el.style.color = '#34d399';
+      } else {
+        el.textContent = 'Server OFFLINE — mode simulasi lokal aktif.';
+        el.style.color = '#fbbf24';
+      }
+    })
+    .catch(function () {
+      el.textContent = 'Server OFFLINE — mode simulasi lokal aktif.';
+      el.style.color = '#fbbf24';
+    });
+}
+
+function loginAdmin() {
+  var p = document.getElementById('adm-pass').value.trim();
+  var e = document.getElementById('adm-err');
+  if (p.length < 8) { e.textContent = 'Password admin minimal 8 karakter.'; e.className = 'err'; return; }
+  adminPass = p;
+  fetch('/api/admin/login', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ pass: p })
+  })
+  .then(function(r) { return r.json().catch(function(){return {};}).then(function(d){ if(!r.ok) throw new Error(r.status === 401 ? 'AUTH' : (d.error || 'SERVER')); return d; }); })
+  .then(function() {
+    return fetch('/api/admin/orders', { headers: { 'x-admin-password': p } });
+  })
+  .then(function(r) { return r.json().catch(function(){return {};}).then(function(d){ if(!r.ok) throw new Error(d.error || 'Gagal memuat pesanan admin.'); return d; }); })
+  .then(function(list) {
+    e.className = 'err hide';
+    adminMode = 'api';
+    adminOrders = Array.isArray(list) ? list : [];
+    showDashboard();
+  })
+  .catch(function(err) {
+    e.textContent = err.message === 'AUTH' ? 'Password admin salah.' : (err.message || 'Backend belum tersedia.');
+    e.className = 'err';
+    adminMode = 'api';
+  });
+}
+function showDashboard() {
+  document.getElementById('adm-login').className = 'hide';
+  document.getElementById('adm-list').className = '';
+  renderDashboard();
+  adminInitCatalog();
+}
+function logoutAdmin() {
+  adminOrders = [];
+  adminPass = '';
+  document.getElementById('adm-pass').value = '';
+  document.getElementById('adm-list').className = 'hide';
+  document.getElementById('adm-login').className = 'ocard';
+}
+function loadAdminOrders() {
+  if (adminMode === 'api' && adminPass) { loginAdmin(); }
+  else { adminOrders = orders.slice(); renderDashboard(); }
+}
+function renderAdminChart() {
+  var canvas = document.getElementById('dash-chart');
+  var note = document.getElementById('dash-chart-note');
+  if (!canvas) return;
+  var rect = canvas.getBoundingClientRect();
+  var w = Math.max(280, Math.floor(rect.width || 320));
+  var h = 180, dpr = window.devicePixelRatio || 1;
+  canvas.width = w * dpr; canvas.height = h * dpr;
+  canvas.style.height = h + 'px';
+  var ctx = canvas.getContext('2d');
+  ctx.scale(dpr, dpr);
+  ctx.clearRect(0, 0, w, h);
+  var labels = [], values = [], now = new Date();
+  for (var i = 6; i >= 0; i--) {
+    var day = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i);
+    labels.push(day.toLocaleDateString('id-ID', {day:'numeric', month:'short'}));
+    values.push(0);
+  }
+  var dated = 0;
+  for (var j = 0; j < adminOrders.length; j++) {
+    var o = adminOrders[j] || {};
+    var raw = o.createdAt || o.created_at || o.date || o.tanggal || o.timestamp || o.created;
+    if (!raw) continue;
+    var dt = typeof raw === 'number' ? new Date(raw < 1000000000000 ? raw * 1000 : raw) : new Date(raw);
+    if (isNaN(dt.getTime())) continue;
+    var diff = Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate()) - new Date(dt.getFullYear(),dt.getMonth(),dt.getDate())) / 86400000);
+    if (diff >= 0 && diff <= 6) { values[6-diff]++; dated++; }
+  }
+  var max = Math.max(4, Math.ceil(Math.max.apply(null, values) / 4) * 4);
+  var left = 28, right = 10, top = 12, bottom = 28;
+  var pw = w-left-right, ph = h-top-bottom;
+  ctx.font = '10px Arial'; ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+  ctx.strokeStyle = '#29293b'; ctx.lineWidth = 1;
+  for (var g = 0; g <= 4; g++) {
+    var y = top + ph*g/4;
+    ctx.beginPath(); ctx.moveTo(left,y); ctx.lineTo(w-right,y); ctx.stroke();
+    ctx.fillStyle = '#85859a'; ctx.fillText(String(Math.round(max*(4-g)/4)), left-7, y);
+  }
+  var pts = values.map(function(v,i){return {x:left+pw*i/6,y:top+ph-(v/max)*ph};});
+  ctx.beginPath();
+  pts.forEach(function(p,i){if(i===0)ctx.moveTo(p.x,p.y);else ctx.lineTo(p.x,p.y);});
+  ctx.strokeStyle = '#c084fc'; ctx.lineWidth = 2.5; ctx.lineJoin = 'round'; ctx.stroke();
+  pts.forEach(function(p,i){
+    ctx.beginPath();ctx.arc(p.x,p.y,3.5,0,Math.PI*2);
+    ctx.fillStyle='#c084fc';ctx.fill();
+    ctx.fillStyle='#a1a1aa';ctx.textAlign='center';ctx.textBaseline='top';
+    ctx.font='9px Arial';ctx.fillText(labels[i],p.x,h-19);
+  });
+  if (note) note.textContent = dated ? 'Jumlah transaksi per hari berdasarkan tanggal pesanan (' + dated + ' pesanan bertanggal).' : 'Belum ada data tanggal pesanan. Grafik akan bergerak setelah pesanan memiliki tanggal dan data tersimpan.';
+}
+function renderDashboard() {
+  var q = (document.getElementById('dash-q').value || '').toLowerCase();
+  var total = adminOrders.length, sukses = 0, omzet = 0, menunggu = 0;
+  var byGame = {};
+  for (var i = 0; i < adminOrders.length; i++) {
+    var o = adminOrders[i];
+    if (o.status === 'SUKSES') { sukses++; omzet += Number(o.price || 0); }
+    else if (o.status === 'MENUNGGU PEMBAYARAN' || o.status === 'DIPROSES' ||
+             o.status === 'MENUNGGU VERIFIKASI' || o.status === 'MENUNGGU_VERIFIKASI') {
+      menunggu++;
+    }
+    if (!byGame[o.game]) byGame[o.game] = { trx: 0, omzet: 0 };
+    byGame[o.game].trx++;
+    if (o.status === 'SUKSES') byGame[o.game].omzet += Number(o.price || 0);
+  }
+  document.getElementById('dash-stats').innerHTML =
+    '<div class="stat-card"><small>Total Transaksi</small><b>' + total + '</b></div>' +
+    '<div class="stat-card ok"><small>Total Omzet Sukses</small><b>Rp ' + omzet.toLocaleString('id-ID') + '</b></div>' +
+    '<div class="stat-card ok"><small>Pesanan Sukses</small><b>' + sukses + '</b></div>' +
+    '<div class="stat-card warn"><small>Menunggu / Proses</small><b>' + menunggu + '</b></div>';
+
+  var arr = [];
+  for (var g in byGame) arr.push([g, byGame[g].trx, byGame[g].omzet]);
+  arr.sort(function (a, b) { return b[1] - a[1]; });
+  var topHtml = '<h4>Game Terlaris</h4>';
+  if (!arr.length) topHtml += '<div style="color:#71717a;font-size:10px">Belum ada data.</div>';
+  for (var j = 0; j < Math.min(arr.length, 5); j++) {
+    var pct = total ? Math.round(arr[j][1] / total * 100) : 0;
+    topHtml += '<div class="tg-row"><div class="tg-top"><b>' + arr[j][0] + '</b><span>' +
+      arr[j][1] + ' trx | Rp ' + arr[j][2].toLocaleString('id-ID') +
+      '</span></div><div class="tg-progress"><i style="width:' + pct + '%"></i></div></div>';
+  }
+  document.getElementById('dash-top').innerHTML = topHtml;
+
+  var statuses = ['SEMUA','BELUM DIPROSES','SEDANG DIPROSES','SUDAH DIPROSES','PRODUK HABIS','MENUNGGU PEMBAYARAN','MENUNGGU VERIFIKASI','MENUNGGU PERSETUJUAN COD','COD_DITERIMA','COD_DITOLAK','DIPROSES','SUKSES','GAGAL'];
+  var tabHtml = '';
+  for (var s = 0; s < statuses.length; s++) {
+    tabHtml += '<button type="button" class="' + (dashFilter === statuses[s] ? 'on' : '') +
+      '" onclick="setDashFilter(\'' + statuses[s] + '\')">' + statuses[s] + '</button>';
+  }
+  document.getElementById('dash-tabs').innerHTML = tabHtml;
+
+  var filtered = [];
+  for (var k = 0; k < adminOrders.length; k++) {
+    var o = adminOrders[k];
+    var st = o.status === 'MENUNGGU_VERIFIKASI' ? 'MENUNGGU VERIFIKASI' : o.status;
+    var cocokStatus = (dashFilter === 'SEMUA' || st === dashFilter);
+    var cocokCari = !q || (o.id + ' ' + o.game + ' ' + o.uid).toLowerCase().indexOf(q) >= 0;
+    if (cocokStatus && cocokCari) filtered.push([o, k]);
+  }
+  var box = document.getElementById('dash-orders');
+  if (!filtered.length) {
+    box.innerHTML = '<div class="empty">Tidak ada transaksi.</div>';
+    return;
+  }
+  var h = '';
+  for (var m = 0; m < filtered.length; m++) {
+    var o = filtered[m][0], idx = filtered[m][1];
+    h += '<div class="ocard">' +
+      '<div class="otop"><b>' + o.game + '</b>' +
+      '<span class="' + ((o.status === 'SUDAH DIPROSES' || o.status === 'SUKSES') ? 'bd' : 'bw') + '">' +
+      o.status + (o.local ? ' (lokal)' : '') + '</span></div>' +
+      '<p style="color:#a1a1aa;font-size:10px">Order ID: ' + o.id + '</p>' +
+      '<p style="color:#d4d4d8">' + o.nom + ' | ID: ' + o.uid + (o.zid ? ' (' + o.zid + ')' : '') + '</p>' +
+      '<p style="color:#d4d4d8">Bayar: ' + o.pay +
+      ' | <b style="color:#c084fc">Rp ' + Number(o.price).toLocaleString('id-ID') + '</b></p>' +
+      (o.pay === 'COD' ? '<p style="color:#fbbf24">Nama COD: <b>' + (o.buyerName || 'Belum diisi') + '</b></p><div class="adm-actions"><button type="button" class="ok" onclick="adminSetStatus(' + idx + ',&#39;COD_DITERIMA&#39;)">Terima COD</button><button type="button" class="del" onclick="adminSetStatus(' + idx + ',&#39;COD_DITOLAK&#39;)">Tolak COD</button></div>' : '') +
+      (o.sn ? '<p style="color:#34d399;font-size:10px">SN: ' + o.sn + '</p>' : '') +
+      '<div class="adm-actions" style="flex-wrap:wrap">' +
+        '<button type="button" onclick="adminSetStatus(' + idx + ',\'BELUM DIPROSES\')">Belum diproses</button>' +
+        '<button type="button" class="warn" onclick="adminSetStatus(' + idx + ',\'SEDANG DIPROSES\')">Sedang diproses</button>' +
+        '<button type="button" class="ok" onclick="adminSetStatus(' + idx + ',\'SUDAH DIPROSES\')">Sudah diproses</button>' +
+        '<button type="button" class="del" onclick="adminSetStatus(' + idx + ',\'PRODUK HABIS\')">Produk habis</button>' +
+        '<button type="button" onclick="openInvoice(adminOrders[' + idx + '])">Invoice</button>' +
+        '<button type="button" class="del" onclick="adminDelete(' + idx + ')">Hapus</button>' +
+      '</div></div>';
+  }
+  box.innerHTML = h;
+  renderAdminChart();
+}
+function adminInitCatalog(){
+  var g=document.getElementById('adm-game'); if(!g) return;
+  g.innerHTML='';
+  for(var i=0;i<LOGOS.length;i++){var op=document.createElement('option');op.value=String(i);op.textContent=LOGOS[i][0];g.appendChild(op);}
+  adminRefreshNominals();
+}
+function adminRefreshNominals(){
+  var g=document.getElementById('adm-game'), n=document.getElementById('adm-nominal'); if(!g||!n) return;
+  var game=LOGOS[Number(g.value)||0]; n.innerHTML='';
+  if(!game) return;
+  for(var i=0;i<game[4].length;i++){var op=document.createElement('option');op.value=String(i);op.textContent=game[4][i][0]+' — Rp '+Number(game[4][i][1]).toLocaleString('id-ID');n.appendChild(op);}
+  adminLoadPrice();
+}
+function adminLoadPrice(){
+  var g=document.getElementById('adm-game'),n=document.getElementById('adm-nominal'),p=document.getElementById('adm-price');
+  if(!g||!n||!p) return; var game=LOGOS[Number(g.value)||0], item=game&&game[4][Number(n.value)||0]; if(item)p.value=item[1];
+}
+function adminCatalogMessage(msg){var e=document.getElementById('adm-product-msg');if(e){e.textContent=msg;e.className='account-message';}}
+function adminSavePrice(){
+  var g=document.getElementById('adm-game'),n=document.getElementById('adm-nominal'),p=document.getElementById('adm-price');
+  var game=LOGOS[Number(g.value)||0], item=game&&game[4][Number(n.value)||0], price=Number(p.value);
+  if(!item||!Number.isFinite(price)||price<1){adminCatalogMessage('Masukkan harga yang valid.');return;}
+  item[1]=Math.round(price); saveCatalogPreview(); adminRefreshNominals(); adminCatalogMessage('Harga tersimpan di perangkat ini (pratinjau).');
+}
+function adminAddProduct(){
+  var g=document.getElementById('adm-game'), name=document.getElementById('adm-new-name').value.trim(), price=Number(document.getElementById('adm-new-price').value);
+  var game=LOGOS[Number(g.value)||0];
+  if(!game||!name||!Number.isFinite(price)||price<1){adminCatalogMessage('Isi nama produk dan harga yang valid.');return;}
+  for(var i=0;i<game[4].length;i++){if(game[4][i][0].toLowerCase()===name.toLowerCase()){adminCatalogMessage('Nama produk sudah ada di game ini.');return;}}
+  game[4].push([name,Math.round(price)]); saveCatalogPreview();
+  document.getElementById('adm-new-name').value='';document.getElementById('adm-new-price').value='';
+  adminRefreshNominals(); adminCatalogMessage('Produk ditambahkan ke katalog pratinjau perangkat ini.');
+}
+
+function setDashFilter(f) { dashFilter = f; renderDashboard(); }
+function adminSetStatus(idx, st) {
+  var o = adminOrders[idx];
+  if (!o) return;
+  var sn = o.sn || '';
+  if (st === 'SUKSES' && !sn) sn = 'SN-' + Math.floor(10000000 + Math.random() * 90000000);
+  if (adminMode === 'local') {
+    o.status = st; o.sn = sn;
+    syncOrderToLocal(o);
+    renderDashboard();
+    renderOrders();
+    return;
+  }
+  fetch('/api/admin/update', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ pass: adminPass, id: o.id, status: st, sn: sn })
+  })
+  .then(function (r) { return r.json().catch(function(){return {};}).then(function(d){ if(!r.ok) throw new Error(d.error || 'Update gagal'); return d; }); })
+  .then(function () {
+    o.status = st; o.sn = sn;
+    syncOrderToLocal(o);
+    renderDashboard();
+    renderOrders();
+  })
+  .catch(function () { alert('Gagal update ke server'); });
+}
+function syncOrderToLocal(o) {
+  if (o._demo) return;
+  for (var i = 0; i < orders.length; i++) {
+    if (orders[i].id === o.id) { orders[i] = o; saveOrders(); return; }
+  }
+  orders.unshift(o);
+  saveOrders();
+}
+function adminDelete(idx) {
+  var o = adminOrders[idx];
+  if (!o) return;
+  if (!confirm('Hapus transaksi ' + o.id + '?')) return;
+  if (adminMode === 'local') {
+    adminOrders.splice(idx, 1);
+    for (var i = 0; i < orders.length; i++) {
+      if (orders[i].id === o.id) { orders.splice(i, 1); saveOrders(); break; }
+    }
+    renderDashboard();
+    renderOrders();
+    return;
+  }
+  fetch('/api/admin/delete', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ pass: adminPass, id: o.id })
+  })
+  .then(function (r) { return r.json().catch(function(){return {};}).then(function(d){ if(!r.ok) throw new Error(d.error || 'Hapus gagal'); return d; }); })
+  .then(function () {
+    adminOrders.splice(idx, 1);
+    for (var i = 0; i < orders.length; i++) {
+      if (orders[i].id === o.id) { orders.splice(i, 1); saveOrders(); break; }
+    }
+    renderDashboard();
+    renderOrders();
+  })
+  .catch(function () { alert('Gagal hapus di server'); });
+}
+
+var bIdx = 0, bTotal = 3, bTrack, bDots;
+function initBanner() {
+  bTrack = document.getElementById('bannerTrack');
+  bDots = document.getElementById('bdots');
+  if (!bTrack || !bDots) return;
+  var h = '';
+  for (var i = 0; i < bTotal; i++) {
+    h += '<span class="' + (i === 0 ? 'on' : '') + '" onclick="goBanner(' + i + ')"></span>';
+  }
+  bDots.innerHTML = h;
+  var startX = 0, dragging = false;
+  var box = document.getElementById('bannerBox');
+  box.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; dragging = true; }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    if (!dragging) return;
+    dragging = false;
+    var diff = e.changedTouches[0].clientX - startX;
+    if (diff < -40) slideBanner(1);
+    else if (diff > 40) slideBanner(-1);
+  });
+  box.addEventListener('mousedown', function (e) { startX = e.clientX; dragging = true; });
+  box.addEventListener('mouseup', function (e) {
+    if (!dragging) return;
+    dragging = false;
+    var diff = e.clientX - startX;
+    if (diff < -40) slideBanner(1);
+    else if (diff > 40) slideBanner(-1);
+  });
+  setInterval(function () { slideBanner(1); }, 4500);
+}
+function slideBanner(dir) { bIdx = (bIdx + dir + bTotal) % bTotal; updateBanner(); }
+function goBanner(i) { bIdx = i; updateBanner(); }
+function updateBanner() {
+  if (!bTrack) return;
+  bTrack.style.transform = 'translateX(-' + (bIdx * 100) + '%)';
+  var ds = bDots.querySelectorAll('span');
+  for (var i = 0; i < ds.length; i++) ds[i].className = (i === bIdx) ? 'on' : '';
+}
+
+loadOrders();
+loadCatalogPreview();
+renderCats('cats1');
+renderHome();
+renderOrders();
+go('beranda');
+initBanner();
+setTimeout(checkAdminHash, 100);
+</script>
+</body>
+</html>

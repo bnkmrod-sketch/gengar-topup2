@@ -1,0 +1,11 @@
+{
+  "name": "gengar-topup-backend",
+  "version": "1.0.1",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "formidable": "^3.5.2"
+  }
+}
