@@ -1,4 +1,4 @@
-GENGAR TOPUP - VERCEL BACKEND
+GENGAR TOPUP - VERCEL BACKEND.
 
 Isi folder:
 - index.html: halaman Gengar Topup yang sudah disambungkan ke API.
